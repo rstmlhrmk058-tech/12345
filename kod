@@ -1,0 +1,33 @@
+#include <iostream>
+using namespace std;
+
+int enBuyukSayiyiHesapla(int hesaplanacakDizi[], int boyut) {
+    int enBuyukSayi = hesaplanacakDizi[0];
+
+    for (int i = 1; i < boyut; i++) {
+        if (hesaplanacakDizi[i] > enBuyukSayi) {
+            enBuyukSayi = hesaplanacakDizi[i];
+        }
+    }
+    return enBuyukSayi;
+}
+
+int main() {
+    int sayilar1[] = {5, 88, 39, 11, 44};
+    int sayilar2[] = {6, 2, 99, 44, 1};
+    int sayilar3[] = {5, 777, 555, 3, 1, 44};
+    int sayilar4[] = {99, 33, 11, 22, 55};
+
+    int donusDegeri1 = enBuyukSayiyiHesapla(sayilar1, 5);
+    int donusDegeri2 = enBuyukSayiyiHesapla(sayilar2, 5);
+    int donusDegeri3 = enBuyukSayiyiHesapla(sayilar3, 6);
+    int donusDegeri4 = enBuyukSayiyiHesapla(sayilar4, 5);
+
+    cout << "En Buyuk Sayilar:" << endl;
+    cout << donusDegeri1 << endl;
+    cout << donusDegeri2 << endl;
+    cout << donusDegeri3 << endl;
+    cout << donusDegeri4 << endl;
+
+    return 0;
+}
